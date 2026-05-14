@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Ber.Stories</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <header class="topbar">
+        <div class="container topbar-inner">
+        <div class="brand">
+            <a href="index.html" class="logo">Ber.Stories</a>
+        </div>
+        <nav class="top-nav">
+            <a href="index.html" class="nav-link">Trang chủ</a>
+            <a href="books.html" class="nav-link">Sách mới</a>
+            <a href="promo.html" class="nav-link">Khuyến mãi</a>
+            <a href="contact.html" class="nav-link">Liên hệ</a>
+            <a href="lab.html" class="nav-link">Bài Lab</a>
+        </nav>
+        <div class="actions">
+            <div class="search">
+            <input id="searchInput" type="search" placeholder="Tìm sách, tác giả, ISBN..." />
+            <button id="searchBtn" class="btn">Tìm kiếm</button>
+            </div>
+            <button id="cartBtn" class="cart-btn">Giỏ hàng <span id="cartCount"> 0</span></button>
+        </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container hero-inner">
+        <div class="hero-left">
+            <h1>Mua sách giá hời cùng Ber</h1>
+            <p>Kho sách online, giao hàng toàn quốc.</p>
+            <div class="hero-cta">
+            <a href="books.html" id="shopAll" class="btn primary">Xem tất cả sách</a>
+            </div>
+        </div>
+        <div class="hero-right">
+            <div class="hero-banner"><img src="img/bn.png" alt=""></div>
+        </div>
+        </div>
+    </section>
+
+    <main class="container main-grid">
+        <aside class="sidebar">
+        <h3>Danh mục</h3>
+        <ul id="categoryList" class="category-list">
+            <li data-cat="all" class="active">Tất cả</li>
+        </ul>
+
+        <h3>Lọc</h3>
+        <label>Giá
+            <select id="priceFilter">
+            <option value="all">Tất cả</option>
+            <option value="under50">Dưới 50.000 ₫</option>
+            <option value="50-150">50.000 - 150.000 ₫</option>
+            <option value="over150">Trên 150.000 ₫</option>
+            </select>
+        </label>
+
+        <label>Sắp xếp
+            <select id="sortSelect">
+            <option value="default">Mặc định</option>
+            <option value="price-asc">Giá tăng dần</option>
+            <option value="price-desc">Giá giảm dần</option>
+            <option value="rating-desc">Đánh giá cao</option>
+            </select>
+        </label>
+
+        <button id="resetFilters" class="btn">Đặt lại</button>
+        </aside>
+
+        <section class="catalog">
+        <div class="catalog-header">
+            <h2>Sản phẩm</h2>
+            <div id="resultsInfo" class="results-info">0 kết quả</div>
+        </div>
+
+        <div id="productsGrid" class="products-grid">
+            <!-- Sản phẩm -->
+        </div>
+
+        <div id="pagination" class="pagination"></div>
+        </section>
+    </main>
+
+    <!-- Chi tiết -->
+    <div id="modal" class="modal hidden">
+        <div class="modal-panel">
+        <button id="modalClose" class="modal-close">X</button>
+        <div id="modalContent"></div>
+        </div>
+    </div>
+
+    <!-- Giỏ hàng -->
+    <div id="cartPanel" class="cart-panel hidden">
+        <div class="cart-header">
+        <h3>Giỏ hàng</h3>
+        <button id="closeCart" class="btn">Đóng</button>
+        </div>
+        <div id="cartItems" class="cart-items"></div>
+        <div class="cart-footer">
+        <div class="cart-summary">Tổng: <strong id="cartTotal">0 ₫</strong></div>
+        <div>
+            <button id="clearCart" class="btn">Xóa</button>
+            <button id="checkoutBtn" class="btn primary">Thanh toán</button>
+        </div>
+        </div>
+    </div>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <a href="index.html" class="footer-brand">Ber.Stories</a>
+            <p class="footer-address"><strong>Địa chỉ</strong>: 180 Cao Lỗ, Phường, Chánh Hưng, Hồ Chí Minh</p>
+            <p class="footer-email"><strong>Email</strong>: <a href="mailto:DH52300393@student.stu.edu.vn" class="footer-link">DH52300393@student.stu.edu.vn</a></p>
+            <p class="footer-inf"><strong>Lê Thanh Đạt - DH52300393 - D23_TH02 - Nhóm 6 Thứ 4 Ca 4</strong></p>
+        </div>
+        
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
